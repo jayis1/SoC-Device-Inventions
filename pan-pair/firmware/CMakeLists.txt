@@ -1,0 +1,11 @@
+# CMake SDK scaffold. Hardware adapter is intentionally not yet implemented.
+cmake_minimum_required(VERSION 3.13)
+include($ENV{PICO_SDK_PATH}/external/pico_sdk_import.cmake)
+project(pan_pair C CXX ASM)
+pico_sdk_init()
+add_executable(pan_pair src/main.c src/pan_pair.c)
+target_include_directories(pan_pair PRIVATE include)
+target_link_libraries(pan_pair pico_stdlib hardware_spi)
+pico_enable_stdio_usb(pan_pair 1)
+pico_enable_stdio_uart(pan_pair 0)
+pico_add_extra_outputs(pan_pair)

@@ -1,0 +1,6 @@
+Ref,Qty,Description,Example part/package,Notes
+U1-U2,2,MAX31855KASA+ K-type thermocouple-to-digital converter,MAX31855KASA+ SOIC-8,3.3 V supply; verify exact datasheet and assembly
+C1-C2,2,100 nF ceramic capacitor,0603 X7R,Each placed at converter supply pins
+J1-J2,2,Polarized K-type thermocouple connector,Miniature thermocouple connector,Match connector polarity to chosen probe
+P1,1,Raspberry Pi Pico,RP2040 module,USB-powered development board
+TC1-TC2,2,Insulated grounded K-type thermocouple probe,Probe selection by user,Temperature rating and sheath insulation vary by model
