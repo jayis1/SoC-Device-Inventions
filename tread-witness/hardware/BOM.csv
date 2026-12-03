@@ -1,0 +1,10 @@
+Reference,Quantity,Part,Manufacturer,MPN,Package_or_requirement,Notes
+U1,1,Raspberry Pi Pico,Raspberry Pi,SC0915,Module,RP2040 board with USB and regulator
+RV1,1,Linear potentiometer,Generic,TBD,10 kohm linear; mechanically coupled 0-10 mm travel,Verify linearity and travel before use
+SW1,1,Momentary normally-open switch,Generic,TBD,Panel mount or through-hole,Capture input to GP15
+D1,1,Indicator LED,Generic,TBD,Low-current 3 or 5 mm,GP14 status indicator
+R1,1,Resistor,Generic,TBD,1 kohm,LED current limiter
+C1,1,Ceramic capacitor,Generic,TBD,100 nF,Across sensor excitation near J2
+J2,1,Three-position connector,Generic,TBD,Keyed preferred,3V3 wiper GND
+J3,1,Two-position connector,Generic,TBD,Keyed preferred,GP15 GND
+J1,1,USB cable,Generic,TBD,Compatible with Pico USB connector,Power/data
