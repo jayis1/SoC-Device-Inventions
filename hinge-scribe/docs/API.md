@@ -1,0 +1,5 @@
+# API and integration notes
+
+Portable core API: `hs_sample(state, logical_open, monotonic_ms, &event)`. Initialize `hs_state` to zero and set `debounce_ms` (recommended initial value 25 ms). First sample establishes baseline without emitting a transition. A state change is accepted only after it persists across the debounce window; clock regression is ignored. The caller must supply monotonic millisecond timestamps and serialize access (e.g. call from main loop, not concurrently from ISR).
+
+For Pico SDK 2.x adapter: configure GP2 input with pull-up, sample at 1 kHz from a repeating timer or main loop, obtain timestamps from `time_us_64()/1000`, and format accepted events as CSV: `uptime_ms,door_open`. Initialize USB stdio and drain the output queue without blocking sensor sampling. Set GP25 as status LED and GP15 input pull-up for optional manual annotations. Enable watchdog only after the sampler and USB loop are running; a reset loses volatile events. The SDK target adapter is not included in this reference core.
