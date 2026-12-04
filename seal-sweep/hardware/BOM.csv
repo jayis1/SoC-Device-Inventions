@@ -1,0 +1,6 @@
+ref,description,quantity,manufacturer_part,package,notes
+U1,Raspberry Pi Pico board,1,Raspberry Pi Pico,through-hole module,RP2040 board with USB connector; official board documentation
+U2,Linear analog Hall sensor,1,AH49E-FA-7,TO-92S,Proposed only; verify exact suffix, supply range, pinout, and output voltage from current datasheet before purchase
+C1,Bypass capacitor,1,0.1uF X7R,0603 or radial,Place adjacent to U2 supply pins
+J1,3-contact encoder,1,Generic mechanical quadrature encoder,PCB or panel mount,Use 3.3V-compatible passive contacts
+SW1,Mark button,1,Momentary normally-open switch,Through-hole,Connect GP2 to ground
