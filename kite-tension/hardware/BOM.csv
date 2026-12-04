@@ -1,0 +1,9 @@
+ref,description,qty,manufacturer_part,package_or_spec
+U1,Raspberry Pi Pico RP2040 module,1,Raspberry Pi Pico,Module
+U2,HX711 load-cell ADC breakout,1,Avia HX711 module,Module
+U3,128x64 I2C OLED,1,SSD1306-compatible display,Module
+S1,50 kg full-bridge S-beam load cell,1,Vendor-specific 50 kg rated beam,Mechanical
+Q1,NPN piezo low-side switch,1,2N3904,TO-92
+R1,Base resistor,1,1k,0603 or through-hole
+BZ1,Passive piezo transducer,1,3.3V-compatible passive piezo,12mm
+J1,USB cable,1,USB-A to Pico micro-USB,External
