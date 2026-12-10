@@ -1,0 +1,8 @@
+Reference,Qty,Description,Package / notes
+J1,1,Raspberry Pi Pico RP2040 board,2x20 2.54 mm headers; USB powered
+R1,1,100 kΩ 1% resistor,0603 or through-hole; ADC wetness divider
+R2,1,4.7 kΩ 1% resistor,0603 or through-hole; 1-Wire pull-up
+C1,1,100 nF ceramic capacitor,0603 X7R; SENSE-to-ground filtering
+U1,1,DS18B20 temperature sensor,TO-92 or waterproof probe; use 3-wire powered mode
+J2,1,Interdigitated copper electrode pair,custom PCB or comb foil; electrically exposed sensing face
+J3,1,3-pin probe connector,2.54 mm header; 3V3/GND/DQ
