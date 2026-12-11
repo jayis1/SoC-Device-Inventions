@@ -1,0 +1,9 @@
+Reference,Manufacturer,Part,Qty,Package / notes
+MCU module,Raspberry Pi,Raspberry Pi Pico (RP2040),1,40-pin module; USB powered
+Magnetic angle sensor,ams OSRAM,AS5600,1,Sensor IC on 3.3 V breakout board; magnet included/compatible
+Button,Generic,Momentary normally-open tactile switch,1,Through-hole or panel mount
+Indicator LED,Generic,Red LED,1,Through-hole
+Series resistor,Generic,1 kOhm resistor,1,0603 or through-hole
+I2C pull-ups,Generic,4.7 kOhm resistor,2,Only fit if breakout lacks suitable 3.3 V pull-ups
+Bypass capacitor,Generic,100 nF ceramic,1,Place at sensor connector if breakout lacks local bypass
+Magnet,Generic,Diametrically magnetized,1,Match sensor datasheet magnet size and air gap
